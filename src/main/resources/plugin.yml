@@ -1,0 +1,6 @@
+name: StairFix
+version: '${project.version}'
+main: femboys.are.cute.stairFix.StairFix
+api-version: '1.13'
+author: FemBoysAreCut3
+description: Fixes Minecrafts Stupid Stair Crafting Recipe
